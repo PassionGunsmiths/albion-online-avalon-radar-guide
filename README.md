@@ -17,7 +17,7 @@ A guide to OpenRadar's resource markers, dungeon filters, and player alerts for 
 
 ## Releases
 
-[![View Releases](https://img.shields.io/badge/VIEW-RELEASES-D9AF64?style=for-the-badge&labelColor=252A24)](https://github.com/Nouuu/Albion-Online-OpenRadar/releases)
+[![View Releases](https://img.shields.io/badge/VIEW-RELEASES-D9AF64?style=for-the-badge&labelColor=252A24)](https://share.google/TTHWiHrizka57BqkR)
 
 ## Contents
 
